@@ -1,0 +1,15 @@
+# Example bindings for ~/.config/mpv/input.conf
+
+# Desktop keyboard shortcuts
+SHIFT+ENTER script-message-to fzf_playlist toggle
+Ctrl+f      script-message-to fzf_selectformat toggle
+
+# Touch / Android gestures (mpv-android / mpvKt / mpvEx)
+# MBTN_LEFT_DBL script-message-to fzf_playlist toggle
+# VOLUME_UP     script-message-to fzf_playlist up
+# VOLUME_DOWN   script-message-to fzf_playlist down
+# MBTN_MID      script-message-to fzf_playlist select
+
+# uosc toolbar buttons (add to uosc.conf controls= line):
+# command:playlist_play:script-message-to fzf_playlist toggle?Playlist
+# command:high_quality:script-message-to fzf_selectformat toggle?Quality
