@@ -1,6 +1,6 @@
-# mpv-fzf-playlist
+# mpv-fzf-playlistf
 
-[![Lint](https://github.com/YOUR_USER/mpv-fzf-playlist/actions/workflows/lint.yml/badge.svg)](https://github.com/YOUR_USER/mpv-fzf-playlist/actions/workflows/lint.yml)
+[![Lint](https://github.com/khonsaloh/mpv-fzf-playlist/actions/workflows/lint.yml/badge.svg)](https://github.com/khonsaloh/mpv-fzf-playlist/actions/workflows/lint.yml)
 
 Ultra-fast, zero-dependency `fzf`-style fuzzy playlist manager for **mpv** (Desktop, Termux, and mpv-android).
 
@@ -16,7 +16,7 @@ Ultra-fast, zero-dependency `fzf`-style fuzzy playlist manager for **mpv** (Desk
 ## Installation
 
 ```sh
-git clone https://github.com/YOUR_USER/mpv-fzf-playlist.git
+git clone https://github.com/khonsaloh/mpv-fzf-playlist.git
 cd mpv-fzf-playlist
 ./install.sh
 ```
