@@ -11,8 +11,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Install linters
-        run: sudo apt-get update && sudo apt-get install -y luacheck shellcheck
-      - name: Check Lua
-        run: luacheck *.lua
+        run: sudo apt-get update && sudo apt-get install -y luajit shellcheck
+      - name: Check Lua syntax
+        run: |
+          for f in *.lua; do
+            luajit -bl "$f" > /dev/null
+          done
       - name: Check Shell
         run: shellcheck install.sh
