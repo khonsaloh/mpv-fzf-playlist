@@ -3,7 +3,7 @@
 
 set -e
 
-SCRIPT_DIR="$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)"
+SCRIPT_DIR="$(CDPATH='' cd -- "$(dirname -- "$0")" && pwd)"
 MPV_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/mpv"
 
 mkdir -p "$MPV_DIR/scripts" "$MPV_DIR/script-opts"
